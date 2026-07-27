@@ -1,0 +1,83 @@
+body {
+  min-height: 100vh;
+  background: #7ffcd0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 40px;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.title {
+  font-size: xx-large;
+  color: black;
+  margin-bottom: 24px;
+}
+
+.login-form {
+  background: #ffffff;
+  padding: 28px 32px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 260px;
+}
+
+/* .field and .pass are just layout wrappers now — no box styling here */
+.field,
+.pass {
+  width: 100%;
+}
+
+/* All the visual styling lives on the actual input elements */
+.field input,
+.pass input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cfd8d3;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  box-sizing: border-box;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.field input:focus,
+.pass input:focus {
+  outline: none;
+  border-color: #f6a821;
+  box-shadow: 0 0 0 3px rgba(246, 168, 33, 0.15);
+}
+
+button[type="submit"] {
+  width: 100%;
+  background: #2f9e6f;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button[type="submit"]:hover {
+  background: #257d59;
+}
+
+.error-msg {
+  color: #b3261e;
+  font-size: 0.85rem;
+  margin: 8px 0 0;
+  text-align: center;
+}
+
+.names{
+     background: #e2f5e4;
+  padding: 28px 32px;
+  border-radius: 12px;
+  
+}
